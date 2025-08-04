@@ -127,7 +127,7 @@ E-Commerce/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Mohammadosama55/CodeSoft_E_commerce.git
    cd E-Commerce
    ```
 
